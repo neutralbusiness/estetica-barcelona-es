@@ -48,11 +48,7 @@ Disallow: /
 User-agent: DotBot
 Disallow: /
 
-# Páginas sin valor de indexación
-Disallow: /solicitud-recibida/
-
 Sitemap: https://www.estetica-barcelona.es/sitemap_index.xml
-Sitemap: https://www.estetica-barcelona.es/page-sitemap.xml
 
 # Ahrefs autorizado (auditorías SEO propias)
 User-agent: AhrefsBot

@@ -470,3 +470,4 @@ h1{max-width:961px}
 .container p,.container-n p{max-width:72ch}
 .blog-empty h1,.blog-empty p,.btn h1,.btn p,.center h1,.center p{margin-inline:auto}
 }
+.editorial>*{min-width:0}

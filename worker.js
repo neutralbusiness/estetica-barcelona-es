@@ -14,6 +14,22 @@ export default {
       return Response.redirect(destino.toString(), 301);
     }
     let __r = await env.ASSETS.fetch(request);
+    if (__r.status === 307 || __r.status === 308) {
+      const loc = __r.headers.get("location");
+      if (loc) return Response.redirect(new URL(loc, request.url).toString(), 301);
+    }
+    if (__r.status === 404 && url.pathname !== url.pathname.toLowerCase()) {
+      const minus = new URL(url);
+      minus.pathname = url.pathname.toLowerCase();
+      const prueba = await env.ASSETS.fetch(new Request(minus.toString(), { method: "HEAD" }));
+      if (prueba.status === 200 || prueba.status === 307 || prueba.status === 308) {
+        if (prueba.status !== 200) {
+          const loc = prueba.headers.get("location");
+          if (loc) return Response.redirect(new URL(loc, minus.toString()).toString(), 301);
+        }
+        return Response.redirect(minus.toString(), 301);
+      }
+    }
     if (url.pathname.endsWith(".txt") && __r.headers.get("content-type") === "text/plain") {
       const __h = new Headers(__r.headers);
       __h.set("content-type", "text/plain; charset=utf-8");

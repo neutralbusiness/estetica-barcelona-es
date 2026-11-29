@@ -10,8 +10,8 @@ Cada página de esta web tiene versión en Markdown: añade `index.md` a su URL 
 - Dirección: Gran Via de les Corts Catalanes 556, Principal 2, 08015 Barcelona (Eixample)
 - Cómo llegar: metro Urgell (L1), a unos tres minutos andando
 - Horario: lunes a viernes de 10:00 a 20:00; sábados y domingos cerrado
-- Teléfono y WhatsApp: 692 601 791
-- Cita: por WhatsApp, por teléfono o con el formulario de https://www.estetica-barcelona.es/contacto/
+- Contacto: «Te llamamos» (dejas tu número en la web y te llaman) o formulario; la web no publica teléfono
+- Cita: con «Te llamamos» o con el formulario de https://www.estetica-barcelona.es/contacto/
 - Pago en el centro con tarjeta o en efectivo
 - Valoración en Google: 4,7 sobre 5 (45 reseñas), ficha https://maps.app.goo.gl/cJs5DnBjaoyFpMp29
 - Más de 500 clientas atendidas en Barcelona

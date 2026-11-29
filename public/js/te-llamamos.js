@@ -73,7 +73,7 @@
   m.setAttribute("aria-labelledby", "tl-t");
   m.innerHTML =
     '<div class="tl-box"><button type="button" class="tl-x" aria-label="Cerrar">×</button>' +
-    '<form novalidate><h2 id="tl-t">' + L("Te llamamos", "Et truquem") + '</h2>' +
+    '<form novalidate method="post" action="https://panel.neutralb.es/api/leads/website"><h2 id="tl-t">' + L("Te llamamos", "Et truquem") + '</h2>' +
     "<p>" + L("Déjanos tu teléfono y te llamamos para darte cita o resolver tus dudas. La valoración previa es gratuita y sin compromiso.", "Deixa'ns el teu telèfon i et truquem per donar-te cita o resoldre els teus dubtes. La valoració prèvia és gratuïta i sense compromís.") + "</p>" +
     '<label>' + L("¿Qué tratamiento te interesa?", "Quin tractament t'interessa?") + '<select name="area" required>' + (areaPagina ? "" : '<option value="" selected disabled>' + L("Elige una opción", "Tria una opció") + '</option>') + opciones + "</select></label>" +
     '<label>' + L("Nombre", "Nom") + '<input type="text" name="name" autocomplete="name" maxlength="120" required></label>' +

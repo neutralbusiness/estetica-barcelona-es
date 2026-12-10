@@ -82,7 +82,7 @@
     '<input type="text" name="empresa_web" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">' +
     '<label class="tl-rgpd"><input type="checkbox" name="rgpd" required><span>' + L('He leído y acepto la <a href="/privacidad/" target="_blank" rel="noopener">política de privacidad</a> y que me llaméis para responder a esta solicitud, incluido el tratamiento de mis datos por proveedores externos de inteligencia artificial.', 'He llegit i accepto la <a href="/privacidad/" target="_blank" rel="noopener">política de privacitat</a> i que em truqueu per respondre aquesta sol·licitud, inclòs el tractament de les meves dades per proveïdors externs d\'intel·ligència artificial.') + '</span></label>' +
     '<div class="tl-msg" role="alert"></div>' +
-    '<button type="submit" class="tl-send">' + ICO + L("Quiero que me llaméis", "Vull que em truqueu") + "</button></form>" +
+    '<button type="submit" class="tl-send">' + ICO + L("Quiero que me llaméis", "Vull que em truqueu") + "</button><p class=nb-rc>Protegido por reCAPTCHA: se aplican la <a href=https://policies.google.com/privacy target=_blank rel=noopener>Política de privacidad</a> y las <a href=https://policies.google.com/terms target=_blank rel=noopener>Condiciones del servicio</a> de Google.</p></form>" +
     '<div class="tl-ok" role="status"><div>✓</div><p>' + L('<strong>Recibido.</strong> Te llamaremos lo antes posible.', '<strong>Rebut.</strong> Et trucarem com més aviat millor.') + '</p></div></div>';
   d.body.appendChild(m);
 
@@ -278,3 +278,7 @@
   addEventListener("resize", function () { clearTimeout(igualar.t); igualar.t = setTimeout(function () { d.querySelectorAll(".tl-btn").forEach(function (b) { b.style.height = ""; }); igualar(); }, 150); });
   if (d.fonts && d.fonts.ready) d.fonts.ready.then(igualar);
 })();
+
+/* reCAPTCHA: distintivo oculto y aviso de Google dentro del formulario, como permite Google
+   (developers.google.com/recaptcha/docs/faq). Antes el botón tapaba el distintivo. */
+(function(){var s=document.createElement("style");s.id="nb-rc-css";s.textContent=".grecaptcha-badge{visibility:hidden!important}.nb-rc{margin:.7em 0 0!important;font-size:.75rem!important;line-height:1.45!important;color:#6b7280!important;text-align:center}.nb-rc a{color:inherit!important;text-decoration:underline}";(document.head||document.documentElement).appendChild(s);})();
